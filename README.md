@@ -1,16 +1,52 @@
-## Hi there 👋
+# 👋 Hi, I'm Vinod Kumar
 
-<!--
-**vinodkumarbwm0025-cyber/vinodkumarbwm0025-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring Data Analyst | Data Science & Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about Data Analytics, Data Science and Machine Learning. I enjoy learning new technologies and working on real-world data projects.
+
+### 👨‍💻 About Me
+
+- 📊 Learning Data Analytics and Data Science.
+- 🐍 Learning Python Programming.
+- 📈 Interested in Data Visualization.
+- 🤖 Exploring Machine Learning.
+- 🎯 Goal: Become a skilled Data Scientist.
+
+### 🛠️ Skills & Technologies
+
+- Python
+- SQL
+- Microsoft Excel
+- Power BI
+- Data Analysis
+- Machine Learning
+- Jupyter Notebook
+
+### 📂 My Projects
+
+| Project | Technology |
+|---|---|
+| Sales Data Analysis | Excel |
+| Student Performance Analysis | Python |
+| Data Cleaning Project | Python |
+| Sales Dashboard | Power BI |
+| SQL Data Analysis | SQL |
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+### 🎯 2027 Goals
+
+- Build 10+ Data Analytics Projects.
+- Improve Python and SQL Skills.
+- Learn Machine Learning.
+- Create Real-World Data Science Projects.
+
+### 🤝 Connect With Me
+
+- GitHub: [My GitHub Profile](https://github.com/YOUR_USERNAME)
+
+⭐ Thanks for visiting my profile!
